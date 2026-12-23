@@ -1,0 +1,11 @@
+# API key and local secrets - never commit
+super-secret-api-key.txt
+.env
+
+# Inputs archive (the extracted documents/ folder is the input)
+documents-*.zip
+
+# Local caches and Python artifacts
+cache/
+__pycache__/
+*.pyc

@@ -1,0 +1,6 @@
+langgraph>=1.2
+langchain-core>=1.9
+langchain-google-genai>=4.6
+pydantic>=2.13
+pypdf>=7.4
+python-dotenv>=1.0

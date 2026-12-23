@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Everything on the receipt is alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services cost 480.00 EUR, over the 200 EUR limit for automatic approval. The reviewer should check that the purchase was needed and agreed."
+3,accommodation,110.00,APPROVED,"The room costs 110.00 EUR per night, within the 120 EUR limit. The claim is for a conference in Belgrade with one night accommodation, which is a normal business expense."
+4,meal,60.00,APPROVED,"The meal costs 60.00 EUR, within the 80 EUR limit for a meal with a client (Omega Ltd). The claim is for a lunch with a client from Omega Ltd, which is a normal business expense supported by a restaurant receipt."
+5,services,150.00,APPROVED,"The cost of 150.00 EUR is within the 200 EUR limit for services. The expense is for renting a conference room for a client presentation, which is a normal business activity."
+6,meal,25.00,APPROVED,"The meal costs 25.00 EUR, within the 30 EUR limit for a meal without a named client. The claim is for a lunch during the workday, which is a normal business expense."
+7,software,80.00,APPROVED,"The cost of 80.00 EUR is within the 200 EUR limit for software. The claim description specifies it is a license for project management software, which is a normal business expense."
+8,meal,18.00,MANUAL_REVIEW,"The same document was also submitted in claim 23. The reviewer should check which claim is valid, so that it is paid only once."
+9,meal,95.00,REJECTED,"The meal costs 95.00 EUR, over the 80 EUR limit for a meal with a client (Delta Ltd)."
+10,equipment,90.00,REJECTED,"Everything on the receipt is for personal use (Wireless game controller, Video game, sports simulation), which is not reimbursed."
+11,services,60.00,MANUAL_REVIEW,The claim description 'misc' is too general to tell what services were bought or why. The reviewer should ask the employee what the expense was for.
+12,equipment,200.00,APPROVED,The cost of 200.00 EUR is within the 200 EUR limit for equipment. The claim is for a keyboard and mouse which are standard work equipment.
+13,transport,10.00,MANUAL_REVIEW,The claim says 30.00 EUR but the document total is 10.00 EUR. The reviewer should ask the employee about the difference.
+14,software,49.00,APPROVED,The cost of 49.00 EUR is within the 200 EUR limit for software. The document shows an icon pack license which matches the description of a UI icon pack one-time license for work.
+15,equipment,-20.00,MANUAL_REVIEW,"The document is a credit note (-20.00 EUR). The reviewer should check whether the original purchase was reimbursed, so that the refund can be deducted."
+16,accommodation,115.00,APPROVED,"The room costs 115.00 EUR per night, within the 120 EUR limit. The description specifies accommodation for a trade fair in Vienna, which is a normal business expense."
+17,accommodation,140.00,APPROVED,"The room costs 110.00 EUR per night, within the 120 EUR limit. The claim description states a business trip to Belgrade for 1 night, and the invoice items (room, dinner, and parking) match a standard business stay."
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services cost 450.00 EUR, over the 200 EUR limit for automatic approval. The reviewer should check that the purchase was needed and agreed."
+19,meal,24.80,APPROVED,"The meal costs 24.80 EUR, within the 80 EUR limit for a meal with a client (Muller GmbH). The claim is for a lunch with client Muller GmbH at a café during working hours, which is a normal business expense."
+20,transport,14.00,APPROVED,"The expense breaks no rule in the policy. The claim description states it was a taxi to a meeting with a client, which is a normal business expense."
+21,services,40.00,MANUAL_REVIEW,"The same document was also submitted in claim 25. The reviewer should check which claim is valid, so that it is paid only once."
+22,accommodation,300.00,REJECTED,"The room costs 150.00 EUR per night, over the 120 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,"The same document was also submitted in claim 8. The reviewer should check which claim is valid, so that it is paid only once."
+24,transport,9.00,APPROVED,"Public transport is always approved, and the amount matches the document."
+25,services,40.00,MANUAL_REVIEW,"The same document was also submitted in claim 21. The reviewer should check which claim is valid, so that it is paid only once."
+26,services,150.00,APPROVED,"The cost of 150.00 EUR is within the 200 EUR limit for services. The claim is for an online course and a technical book, which are normal professional development and work-related expenses."
+27,services,100.00,APPROVED,The cost of 100.00 EUR is within the 200 EUR limit for services. The expense is for contract translation which is a normal business service for work.
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, over the 30 EUR limit for a meal without a named client."
+29,other,45.00,MANUAL_REVIEW,The claim description 'Expenses' is too general to tell what was bought or why. The reviewer should ask the employee what the expense was for.
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services cost 530.00 EUR, over the 200 EUR limit for automatic approval. The reviewer should check that the purchase was needed and agreed."
+31,services,35.00,APPROVED,"The cost of 35.00 EUR is within the 200 EUR limit for services. The invoice is for a day pass at a coworking space in Ljubljana, matching the claim description of a workday."
+32,transport,12.00,APPROVED,"Public transport is always approved, and the amount matches the document."
+33,transport,12.00,MANUAL_REVIEW,"The taxi ride took place at 03:10 on a Saturday morning, making the business purpose stated in the description doubtful. The reviewer should ask the employee what the expense was for."
+34,equipment,150.00,APPROVED,"The cost of 150.00 EUR is within the 200 EUR limit for equipment. The claim description specifies the expense is a monitor for work, which is a normal equipment expense for doing a job."
+35,software,-12.00,MANUAL_REVIEW,"The document is a credit note (-12.00 EUR). The reviewer should check whether the original purchase was reimbursed, so that the refund can be deducted."
+36,services,120.00,APPROVED,"The cost of 120.00 EUR is within the 200 EUR limit for services. The invoice is for a workshop room rental, which matches the claim description of a room for a team workshop and is a normal business expense."
+37,transport,59.90,APPROVED,"Public transport is always approved, and the amount matches the document."
+38,software,12.00,APPROVED,The cost of 12.00 EUR is within the 200 EUR limit for software. The monthly license for a note-taking tool is a normal everyday work software expense.
+39,transport,30.00,APPROVED,"Public transport is always approved, and the amount matches the document."
+40,meal,6.00,APPROVED,"The meal costs 6.00 EUR, within the 30 EUR limit for a meal without a named client. The claim describes the expense as breakfast on a business trip, and the receipt from a bakery matches a normal morning meal."
